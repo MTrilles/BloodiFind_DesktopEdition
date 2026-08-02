@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #F9FAFB; margin: 0; padding: 0; }
+            .email-container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #e5e7eb; }
+            .header { background-color: #ffffff; padding: 30px; text-align: center; border-bottom: 4px solid #8B0000; }
+            .logo { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 10px; }
+            .brand-name { color: #8B0000; font-size: 24px; font-weight: 600; margin: 0; }
+            .content { padding: 40px 30px; text-align: center; color: #333333; }
+            .h1 { font-size: 22px; font-weight: 600; margin-bottom: 20px; color: #111; }
+            .text { font-size: 16px; line-height: 1.6; color: #6B7280; margin-bottom: 30px; }
+            .btn-verify { display: inline-block; background-color: #8B0000; color: #ffffff !important; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 16px; transition: background 0.3s; }
+            .btn-verify:hover { background-color: #a60000; }
+            .footer { background-color: #F9FAFB; padding: 20px; text-align: center; font-size: 12px; color: #9CA3AF; border-top: 1px solid #e5e7eb; }
+            .link-text { color: #8B0000; text-decoration: none; }
+            .warning-text { font-size: 14px; color: #8B0000; margin-top: 10px; line-height: 1.5; }
+        </style>
+    </head>
+    <body>
+        <div class="email-container">
+            <div class="header">
+                <div class="brand-name">Bloodifind</div>
+            </div>
+            
+            <div class="content">
+                <div class="h1">Verify your email address</div>
+                <p class="text">
+                    Hi {{ first_name }},<br><br>
+                    Thank you for joining Bloodifind. To start connecting with donors and helping save lives, please verify your email address by clicking the button below.
+                </p>
+                
+                <a href="{{ confirm_url }}" class="btn-verify">Verify Email & Login</a>
+                
+                <p class="text" style="margin-top: 30px; font-size: 14px; margin-bottom: 5px;">
+                    If you didn't create an account, you can safely ignore this email.
+                </p>
+                
+                <p class="warning-text">
+                    <strong>Note:</strong> This verification link is valid for <strong>1 hour</strong>. If you do not verify your account within this timeframe, your unverified account will be automatically deleted.
+                </p>
+            </div>
+
+            <div class="footer">
+                &copy; 2025 Bloodifind. All rights reserved.<br>
+                Sitio Mapagmahal, Brgy. Pagsawitan, Sta. Cruz, Laguna
+            </div>
+        </div>
+    </body>
+</html>
